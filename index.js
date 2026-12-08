@@ -27,3 +27,28 @@ console.log(messsage)
 // 7. Array
 // 8. Object
 // 9. Float
+
+// Conditions and loops...
+let delivery = 10;
+if (subtotal >= 100){
+    delivery = 0;
+} else if (subtotal >= 50){
+    delivery = 5
+}
+
+
+const total = subtotal + delivery;
+
+console.log(total)
+
+let Delivery = [];
+let place = {
+    accra: 0,
+    kumasi: 200,
+    tamale: 300,
+}
+
+if (subtotal >= 100 && place.accra){
+    console.log(`Order total ${subtotal} and location accra qualifies for ${place.accra}`)
+    // subtotal is 125
+} else if (subtotal >= 100 && place.accra){}
